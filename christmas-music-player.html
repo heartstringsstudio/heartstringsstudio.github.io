@@ -560,7 +560,7 @@
         btn.innerHTML =
           '<span class="num"><span class="num-text">' + (i + 1) + '</span>' +
           '<span class="eq" aria-hidden="true"><span></span><span></span><span></span></span></span>' +
-          '<img src="assets/thumbs/' + t.id + '.jpg" alt="" loading="lazy" width="76" height="43" />' +
+          '<img src="https://i.ytimg.com/vi/' + t.id + '/hqdefault.jpg" alt="" loading="lazy" width="76" height="43" />' +
           '<span class="t-text"><span class="t-title"></span><span class="t-sub"></span></span>';
         btn.querySelector(".t-title").textContent = t.title;
         btn.querySelector(".t-sub").textContent = t.sub;
@@ -609,7 +609,7 @@
               title: t.title,
               artist: "Heartstrings Studio",
               album: "A Heartstrings Christmas",
-              artwork: [{ src: new URL("assets/thumbs/" + t.id + ".jpg", document.baseURI).href, sizes: "480x360", type: "image/jpeg" }]
+              artwork: [{ src: new URL("https://i.ytimg.com/vi/" + t.id + "/hqdefault.jpg", document.baseURI).href, sizes: "480x360", type: "image/jpeg" }]
             });
           } catch (e) { /* artwork is a nicety, not a requirement */ }
         }
