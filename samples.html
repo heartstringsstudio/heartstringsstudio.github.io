@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Heartstrings Studio — Song Samples</title>
+<style>
+  :root{
+    --bg:#0b2113; --bg2:#143622; --cream:#f7f1de; --gold:#d9a441; --red:#C1272D;
+    --card:#122e1b; --muted:#cfc7ab;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html,body{margin:0; padding:0;}
+  body{
+    background:linear-gradient(180deg,var(--bg2),var(--bg) 240px);
+    color:var(--cream);
+    font-family:Georgia,'Times New Roman',serif;
+    padding:20px 16px 40px;
+    max-width:560px; margin:0 auto;
+  }
+  header{text-align:center; padding:8px 4px 4px;}
+  h1{font-size:26px; margin:0 0 6px; letter-spacing:.5px;}
+  .sub{color:var(--muted); font-size:15px; line-height:1.45; margin:0 auto; max-width:420px;}
+  #playerWrap{
+    position:sticky; top:0; z-index:5;
+    margin:18px 0 6px; border-radius:12px; overflow:hidden;
+    box-shadow:0 6px 24px rgba(0,0,0,.5);
+    background:#000; aspect-ratio:16/9; display:none;
+  }
+  #playerWrap iframe, #player{width:100%; height:100%; display:block;}
+  #nowPlaying{text-align:center; font-size:14px; color:var(--gold); min-height:20px; margin:6px 0 2px;}
+  .song{
+    display:flex; gap:12px; align-items:center;
+    background:var(--card); border:1px solid rgba(217,164,65,.35);
+    border-radius:12px; padding:10px; margin:12px 0; cursor:pointer;
+  }
+  .song:active{transform:scale(.99);}
+  .song img{width:104px; height:78px; object-fit:cover; border-radius:8px; flex:0 0 auto;}
+  .song .t{flex:1 1 auto; min-width:0;}
+  .song h2{font-size:18px; margin:0 0 4px;}
+  .song p{margin:0; font-size:13.5px; color:var(--muted); line-height:1.4;}
+  .play{
+    flex:0 0 auto; width:46px; height:46px; border-radius:50%;
+    background:var(--red); color:#fff; border:none; font-size:19px;
+    display:flex; align-items:center; justify-content:center; cursor:pointer;
+  }
+  .song.playing{border-color:var(--gold); box-shadow:0 0 0 1px var(--gold);}
+  .order{
+    margin-top:26px; background:var(--card); border:1px solid var(--gold);
+    border-radius:12px; padding:18px 16px; text-align:center;
+  }
+  .order h2{margin:0 0 8px; font-size:21px; color:var(--gold);}
+  .order p{margin:6px 0; font-size:15px; line-height:1.5;}
+  .price{font-size:24px; font-weight:bold;}
+  footer{text-align:center; color:var(--muted); font-size:12.5px; margin-top:22px; line-height:1.5;}
+  a{color:var(--gold);}
+</style>
+</head>
+<body>
+<header>
+  <h1>Heartstrings Studio</h1>
+  <p class="sub">I write custom songs from real stories — for memorials, weddings, and the people you love. Tap any song below and it plays right here.</p>
+</header>
+
+<div id="playerWrap"><div id="player"></div></div>
+<div id="nowPlaying"></div>
+
+<div class="song" data-id="a50GgjTQago" data-title="I'm Still Here">
+  <img src="https://i.ytimg.com/vi/a50GgjTQago/hqdefault.jpg" alt="I'm Still Here">
+  <div class="t">
+    <h2>I'm Still Here</h2>
+    <p>A memorial song written in the voice of the one who's gone — what they'd say back if they could.</p>
+  </div>
+  <button class="play" aria-label="Play I'm Still Here">▶</button>
+</div>
+
+<div class="song" data-id="DDsbSRCG2Xg" data-title="M-O-T-H-E-R">
+  <img src="https://i.ytimg.com/vi/DDsbSRCG2Xg/hqdefault.jpg" alt="M-O-T-H-E-R">
+  <div class="t">
+    <h2>M-O-T-H-E-R</h2>
+    <p>For the mama who held it all together — the million things she gave, spelled out one letter at a time.</p>
+  </div>
+  <button class="play" aria-label="Play M-O-T-H-E-R">▶</button>
+</div>
+
+<div class="song" data-id="scwM7dTLA1Q" data-title="The Quiet After">
+  <img src="https://i.ytimg.com/vi/scwM7dTLA1Q/hqdefault.jpg" alt="The Quiet After">
+  <div class="t">
+    <h2>The Quiet After</h2>
+    <p>For the weeks after the funeral, when the house gets quiet and everybody else has gone home.</p>
+  </div>
+  <button class="play" aria-label="Play The Quiet After">▶</button>
+</div>
+
+<div class="song" data-id="ky9qr3PdKr8" data-title="I Knew All the Words">
+  <img src="https://i.ytimg.com/vi/ky9qr3PdKr8/hqdefault.jpg" alt="I Knew All the Words">
+  <div class="t">
+    <h2>I Knew All the Words</h2>
+    <p>Fifty years of knowing every verse — and learning what they were really for. Written from Tina's own story.</p>
+  </div>
+  <button class="play" aria-label="Play I Knew All the Words">▶</button>
+</div>
+
+<div class="order">
+  <h2>Want one written for your person?</h2>
+  <p class="price">$125 through December 20</p>
+  <p>One custom song, written from the story you tell me — their name, their little details, the things only your family knows. Ready in 48–72 hours, with a free gift reveal card to give them before the song is ready.</p>
+  <p><strong>Just message me right here and tell me who it's for.</strong> That's the whole first step.</p>
+  <p>More about the studio: <a href="https://heartstringswv.com">heartstringswv.com</a></p>
+</div>
+
+<footer>Heartstrings Studio · Lumberport, West Virginia<br>Custom songs. Real stories.</footer>
+
+<script>
+  var tag = document.createElement('script');
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+  var player = null, apiReady = false, pendingId = null, pendingTitle = null;
+  function onYouTubeIframeAPIReady(){
+    apiReady = true;
+    if (pendingId) startPlayer(pendingId, pendingTitle);
+  }
+  function startPlayer(id, title){
+    var wrap = document.getElementById('playerWrap');
+    wrap.style.display = 'block';
+    document.getElementById('nowPlaying').textContent = 'Now playing: ' + title;
+    if (player) {
+      player.loadVideoById(id);
+    } else {
+      player = new YT.Player('player', {
+        videoId: id,
+        playerVars: { playsinline: 1, rel: 0 },
+        events: { onReady: function(e){ e.target.playVideo(); } }
+      });
+    }
+    wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.querySelectorAll('.song').forEach(function(card){
+    card.addEventListener('click', function(){
+      document.querySelectorAll('.song').forEach(function(c){ c.classList.remove('playing'); });
+      card.classList.add('playing');
+      var id = card.getAttribute('data-id'), title = card.getAttribute('data-title');
+      if (apiReady) { startPlayer(id, title); }
+      else { pendingId = id; pendingTitle = title; }
+    });
+  });
+</script>
+</body>
+</html>
